@@ -1,3 +1,8 @@
-Welcome to the ProjectOrion wiki!
-- aaa
-- aaa
+#Game Design Document
+
+##目的
+
+##ゲームメカニクス
+
+##レベルデザイン
+
